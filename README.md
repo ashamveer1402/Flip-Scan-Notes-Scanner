@@ -13,7 +13,7 @@ Turn short lecture page-flip videos into clean, deduplicated PDFs—no per-page 
 ```bash
 git clone [https://github.com/ashamveer1402/flipscan.git](https://github.com/ashamveer1402/flipscan.git)
 cd flipscan
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m venv .venv && source .venv/bin/activate  
 pip install -r requirements.txt
 python -m flipscan.cli --input samples/demo.mp4 --output out.pdf
 streamlit run app/streamlit_app.py
